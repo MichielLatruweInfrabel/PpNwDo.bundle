@@ -20,44 +20,20 @@
 		Platform="AutoCAD*"
 		SeriesMin="R25.0" 
 		SeriesMax="R25.1" 
-		SupportPath="./Contents/Block/;./Contents/Help/" 
-		ToolPalettePath="./Contents/Toolpalettes/" 
 	/>
 
 	<Components>
 	
-
-
-				<ComponentEntry
-		AppName="CadStandard"
-		AppDescription="CadStandard"
-		ModuleName="./Contents/Plugin/CadStandard.dll"
-		/>
-
 		<ComponentEntry
-		AppName="BlockEdit"
-		AppDescription="BlockEdit"
-		ModuleName="./Contents/Plugin/BlockEdit.dll"
+		AppName="BlockBrowserDrawingOfficePowerGent"
+		AppDescription="BlockBrowserDrawingOfficePowerGent"
+		ModuleName="./Contents/Plugin/BlockBrowserDrawingOfficePowerGent.dll"
 		/>
-	
 
-	
-		<ComponentEntry
-		AppName="CmdTools"
-		AppDescription="CmdTools"
-		ModuleName="./Contents/Plugin/CmdTools.dll"
-		/>
-		
 		<ComponentEntry
 		AppName="LezenEnSchrijvenLegende"
 		AppDescription="LezenEnSchrijvenLegende"
 		ModuleName="./Contents/Plugin/LezenEnSchrijvenLegende.dll"
-		/>
-		
-		<ComponentEntry
-		AppName="PlotPdf"
-		AppDescription="PlotPdf"
-		ModuleName="./Contents/Plugin/PlotPdf.dll"
 		/>
 		
 		<ComponentEntry
@@ -72,23 +48,6 @@
 		ModuleName="./Contents/Plugin/TitleBlockManager.dll"
 		/>
 
-				<ComponentEntry
-		AppName="ToolPalette"
-		AppDescription="ToolPalette"
-		ModuleName="./Contents/Plugin/ToolPalette.dll"
-		/>
-
-		<ComponentEntry
-		AppName="ToolPaletteVvdk"
-		AppDescription="ToolPaletteVvdk"
-		ModuleName="./Contents/Plugin/ToolPaletteVvdk.dll"
-		/>
-
-		<ComponentEntry
-			AppName="InfrabelSettings"
-			Version="1.0.0"
-			ModuleName="./Contents/Lisp/InfrabelSettings.lsp"
-		/>
 	
 	</Components>
 
